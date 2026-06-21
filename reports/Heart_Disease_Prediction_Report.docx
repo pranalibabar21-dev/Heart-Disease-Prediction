@@ -1,0 +1,246 @@
+# HEART DISEASE PREDICTION USING MACHINE LEARNING
+
+## Project Report
+
+### Submitted By
+
+**Pranali Babar**
+
+
+# ABSTRACT
+
+Heart disease is one of the leading causes of death worldwide. Early detection and prediction can significantly reduce health risks and improve treatment outcomes. This project develops a machine learning model that predicts the likelihood of heart disease using patient medical data. Logistic Regression is used as the classification algorithm. The system analyzes various health parameters and provides predictions with good accuracy.
+
+---
+
+# CHAPTER 1: INTRODUCTION
+
+Heart disease affects millions of people globally. Predictive analytics and machine learning can assist healthcare professionals by identifying patients at risk before serious complications occur.
+
+The project focuses on analyzing patient health records and predicting the presence of heart disease using machine learning techniques.
+
+---
+
+# CHAPTER 2: OBJECTIVES
+
+## Primary Objectives
+
+* Predict heart disease using machine learning.
+* Analyze patient health parameters.
+* Improve early diagnosis.
+* Evaluate model performance using accuracy metrics.
+
+## Secondary Objectives
+
+* Visualize healthcare data.
+* Learn predictive modeling techniques.
+* Understand classification algorithms.
+
+---
+
+# CHAPTER 3: TECHNOLOGIES USED
+
+## Programming Language
+
+* Python
+
+## Libraries
+
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* Scikit-learn
+
+## Development Environment
+
+* VS Code
+* Jupyter Notebook
+
+---
+
+# CHAPTER 4: DATASET DESCRIPTION
+
+The dataset contains patient medical records with the following attributes:
+
+* Age
+* Sex
+* Chest Pain Type
+* Resting Blood Pressure
+* Cholesterol
+* Fasting Blood Sugar
+* ECG Results
+* Maximum Heart Rate
+* Exercise Induced Angina
+* Old Peak
+* Slope
+* CA
+* Thal
+* Target Variable
+
+Dataset Size:
+
+* Records: 303
+* Features: 13
+* Target Column: Heart Disease Status
+
+---
+
+# CHAPTER 5: METHODOLOGY
+
+## Step 1: Data Collection
+
+The heart disease dataset is loaded from a CSV file.
+
+## Step 2: Data Preprocessing
+
+* Missing value checking
+* Data validation
+* Feature selection
+
+## Step 3: Data Analysis
+
+Statistical analysis is performed using Pandas functions.
+
+## Step 4: Data Splitting
+
+The dataset is divided into:
+
+* Training Data (80%)
+* Testing Data (20%)
+
+## Step 5: Model Training
+
+Logistic Regression is used to train the machine learning model.
+
+## Step 6: Model Evaluation
+
+The trained model is evaluated using:
+
+* Training Accuracy
+* Testing Accuracy
+
+## Step 7: Prediction
+
+The model predicts whether a patient has heart disease or not.
+
+---
+
+# CHAPTER 6: SYSTEM ARCHITECTURE
+
+Patient Dataset
+
+↓
+
+Data Preprocessing
+
+↓
+
+Feature Selection
+
+↓
+
+Train-Test Split
+
+↓
+
+Logistic Regression Model
+
+↓
+
+Prediction
+
+↓
+
+Result Generation
+
+---
+
+# CHAPTER 7: RESULTS
+
+## Training Accuracy
+
+85.54%
+
+## Testing Accuracy
+
+80.33%
+
+## Prediction Example
+
+Prediction Result: [0]
+
+The Person does NOT have Heart Disease
+
+The model successfully predicts heart disease status using patient medical information.
+
+---
+
+# CHAPTER 8: ADVANTAGES
+
+* Fast prediction process
+* Supports healthcare decision making
+* Easy to use
+* Cost effective
+* Helps early disease detection
+
+---
+
+# CHAPTER 9: LIMITATIONS
+
+* Depends on dataset quality
+* Limited features
+* Not a replacement for medical diagnosis
+
+---
+
+# CHAPTER 10: FUTURE SCOPE
+
+* Integration with hospital systems
+* Mobile healthcare applications
+* Real-time patient monitoring
+* AI-powered healthcare assistants
+* Cloud-based healthcare analytics
+
+---
+
+# CHAPTER 11: CONCLUSION
+
+The Heart Disease Prediction project successfully demonstrates the use of machine learning in healthcare analytics. Logistic Regression was used to predict heart disease based on patient health records. The model achieved approximately 80% testing accuracy and can assist in early diagnosis and risk assessment.
+
+---
+
+# REFERENCES
+
+1. Scikit-Learn Documentation
+2. Pandas Documentation
+3. NumPy Documentation
+4. Machine Learning Research Papers
+5. Heart Disease Dataset Documentation
+
+---
+
+# APPENDIX
+
+## Software Requirements
+
+* Python 3.x
+* VS Code
+* Pandas
+* NumPy
+* Scikit-learn
+* Matplotlib
+* Seaborn
+
+## Hardware Requirements
+
+* Intel i5 Processor
+* 4GB RAM or Higher
+* Windows 10
+
+## Project Files
+
+* Heart_Disease_Prediction.py
+* heart_disease_data.csv
+* README.md
+* requirements.txt
